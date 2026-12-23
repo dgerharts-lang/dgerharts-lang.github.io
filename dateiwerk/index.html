@@ -4,7 +4,7 @@
 <style>
 *{box-sizing:border-box}body{margin:auto;max-width:740px;padding:32px 22px 72px;background:#fafaf6;color:#171831;font:17px/1.6 system-ui,sans-serif}nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}a{color:#00655f;text-underline-offset:4px}header{margin:38px 0;background:#14112e;color:white;border-radius:26px;padding:30px}h1{font-size:clamp(34px,8vw,56px);line-height:1;margin:0;color:#ccfa52;letter-spacing:-.05em}h2{border-top:1px solid #ccc;padding-top:24px;margin-top:42px;line-height:1.15}h3{margin:26px 0 6px;font-size:19px}p{margin:6px 0 14px}header p{margin:16px 0 0}small{color:#50506a}
 </style></head><body>
-<nav><a href="#hilfe">Hilfe</a><a href="#datenschutz">Datenschutz</a><a href="/ein-strich/#impressum">Impressum</a></nav>
+<nav><a href="#hilfe">Hilfe</a><a href="#dienste">Externe Dienste</a><a href="#datenschutz">Datenschutz</a><a href="/ein-strich/#impressum">Impressum</a></nav>
 <header><h1>DateiWerk</h1><p>Fotos lesen, Aufgaben vorbereiten und Dateien ordnen. Deine Abläufe auf dem iPhone.</p></header>
 <h2 id="hilfe">Hilfe und Kontakt</h2>
 <p><a href="mailto:d.gerharts@me.com?subject=DateiWerk">d.gerharts@me.com</a> · Bitte nenne die iOS-Version und die Schritte bis zum Problem. Schicke keine API-Schlüssel, privaten Dokumente oder Zugangsdaten.</p>
@@ -14,6 +14,19 @@
 <p>Die kostenlose Version speichert zwei eigene Abläufe. Vorlagen, Werkzeuge und API-Verbindungen bleiben frei nutzbar. Pro hebt die Speichergrenze per Einmalkauf auf. Unter „Dienste“ → „DateiWerk Pro“ kannst du den Kauf mit demselben Apple Account wiederherstellen. Externe Dienste können unabhängig davon Kosten berechnen.</p>
 <h3>Warum fehlt ein Ergebnis?</h3>
 <p>Prüfe im Verlauf den ersten fehlgeschlagenen Schritt. Eingescannte PDFs ohne Textschicht lassen sich als Foto oder Screenshot auslesen. Prüfe bei abgebrochenen Netzwerkaufrufen vor einer Wiederholung, ob der Anbieter die Anfrage bereits verarbeitet hat.</p>
+<h2 id="dienste">Regeln für externe Dienste</h2>
+<p>Du kannst DateiWerk auch ohne externe Dienste verwenden. Für eine Verbindung entscheidest du, welcher Anbieter welche Daten erhält. Prüfe vor jedem Aufruf die Zieladresse, den Auftrag und die Inhalte.</p>
+<h3>Was darf ich verwenden?</h3>
+<p>Nutze nur eigene oder ausdrücklich autorisierte Zugänge und beachte die Bedingungen des Dienstes. Prüfe, ob du Inhalte abrufen, verarbeiten, speichern und weitergeben darfst. Hole erforderliche Einwilligungen ein. Entferne persönliche und vertrauliche Angaben, wenn dir die Berechtigung fehlt. Bei beruflichen Unterlagen musst du auch die Vorgaben deiner Organisation beachten.</p>
+<h3>Was kostet ein Aufruf?</h3>
+<p>Der Anbieter kann Anfragen und Wiederholungen separat berechnen. DateiWerk Pro enthält kein API-Guthaben. Setze beim Anbieter möglichst enge Berechtigungen und Kostenlimits. Widerrufe einen offengelegten Schlüssel beim Anbieter. Das Löschen des Profils allein sperrt ihn nicht.</p>
+<h3>Wo finde ich die Bedingungen?</h3>
+<ul><li>OpenAI · <a href="https://openai.com/policies/services-agreement/">API-Bedingungen</a> · <a href="https://platform.openai.com/docs/guides/your-data">Datenverarbeitung</a> · <a href="https://help.openai.com/en/articles/5112595-best-practices-for-api-key-safety">Schlüsselsicherheit</a></li>
+<li>Anthropic · <a href="https://www.anthropic.com/legal/commercial-terms">API-Bedingungen</a> · <a href="https://www.anthropic.com/legal/privacy">Datenschutz</a></li></ul>
+<p>OpenAI empfiehlt, Schlüssel auf einem eigenen Server zu verwalten. DateiWerk verbindet sich direkt mit dem gewählten Ziel. Nutze bei Bedarf einen eigenen kompatiblen Server, der den Anbieterschlüssel verwaltet. Bei selbst gewählten Adressen prüfe Betreiber, Bedingungen, Preise und Datenschutz direkt beim jeweiligen Dienst.</p>
+<h3>Was muss ich vor der Übernahme prüfen?</h3>
+<p>KI kann Fakten erfinden, auslassen oder falsch wiedergeben. Vergleiche Ergebnisse mit dem Original, besonders Fristen, Beträge, Kontodaten und Empfänger. Prüfe auch die Rechte am Ergebnis. Führe nur Code aus, den du verstehst. Web-Aufrufe können beim Ziel sofort Aktionen auslösen. Prüfe vor einer Wiederholung, ob die Aktion bereits ausgeführt wurde.</p>
+<p>Deine Freigabe gilt für den jeweiligen Aufruf. Sie ersetzt weder die Erlaubnis betroffener Personen noch Nutzungsrechte. Die gesetzlichen Pflichten des App-Anbieters und deine gesetzlichen Rechte bleiben unberührt.</p>
 <h2 id="datenschutz">Datenschutzerklärung</h2>
 <small>Stand 23. Dezember 2026 · DateiWerk für iOS</small>
 <p>Verantwortlich für diese Seite und den Support ist Daniel Gerharts, <a href="mailto:d.gerharts@me.com">d.gerharts@me.com</a>. Die Anschrift findest du im <a href="/ein-strich/#impressum">Impressum</a>.</p>
