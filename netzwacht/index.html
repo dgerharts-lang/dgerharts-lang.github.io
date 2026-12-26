@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Netzwacht · Hilfe und Datenschutz</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:740px;padding:32px 22px 72px;background:#f6f8f7;color:#0c1319;font:17px/1.6 system-ui,sans-serif}nav{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}a{color:#0b6b52;text-underline-offset:4px;overflow-wrap:anywhere}header{margin:38px 0;background:#0c1319;color:white;border-radius:26px;padding:30px}h1{font-size:clamp(34px,8vw,56px);line-height:1;margin:0;color:#8efacb;letter-spacing:-.05em}h2{border-top:1px solid #ccc;padding-top:24px;margin-top:42px;line-height:1.15}h3{margin:26px 0 6px;font-size:19px}p{margin:6px 0 14px}header p{margin:16px 0 0}small{color:#4c5a63}
+</style></head><body>
+<nav><a href="#hilfe">Hilfe</a><a href="#regeln">Zulässige Nutzung</a><a href="#datenschutz">Datenschutz</a><a href="/ein-strich/#impressum">Impressum</a></nav>
+<header><h1>Netzwacht</h1><p>Netzwerk prüfen, Geräte finden und Sicherheit bewerten. Für IT-Profis auf iPhone und iPad.</p></header>
+<h2 id="hilfe">Hilfe und Kontakt</h2>
+<p><a href="mailto:d.gerharts@me.com?subject=Netzwacht">d.gerharts@me.com</a> · Bitte nenne die App-Version, die iOS-Version, das Routermodell und die Schritte bis zum Problem. Schicke keine Kennwörter, Zugangsdaten oder vollständigen Diagnosedateien fremder Netze.</p>
+<h3>Wie beginne ich?</h3>
+<p>Verbinde dich mit dem WLAN, das du prüfen möchtest, und tippe auf der Startseite auf „Netz prüfen“. Netzwacht misst die Internetverbindung, sucht Geräte im lokalen Netz und prüft häufige Ports. Beim ersten Start fragt iOS nach dem Zugriff auf das lokale Netzwerk. Ohne diese Erlaubnis findet die App keine Geräte.</p>
+<h3>Warum fehlen MAC-Adressen und Hersteller?</h3>
+<p>iOS gibt Apps die MAC-Adressen anderer Geräte nicht heraus. Netzwacht zeigt sie, sobald du unter „Router verbinden“ deinen Router ausliest. Ohne Routerdaten erscheinen IP-Adresse, Name und offene Ports.</p>
+<h3>Warum wird ein Gerät nicht gefunden?</h3>
+<p>Geräte im Ruhezustand oder mit Firewall antworten oft weder auf Ping noch auf TCP. Gastnetze und getrennte WLAN-Segmente lassen keinen Zugriff zu. Prüfe außerdem unter Einstellungen → Datenschutz &amp; Sicherheit → Lokales Netzwerk, ob Netzwacht zugelassen ist.</p>
+<h3>Was bedeutet „Nicht geprüft“?</h3>
+<p>Netzwacht bewertet nur, was gemessen oder ausgelesen wurde. Fehlende Daten gelten nie als unauffällig. Unter „Prüfumfang“ siehst du, welche Bereiche bewertet sind.</p>
+<h3>Welche Router werden unterstützt?</h3>
+<p>Am umfassendsten wird die FRITZ!Box ausgelesen. Weitere Heimrouter und Controller liefern je nach Modell und Firmware weniger Daten. Die Werkzeuge funktionieren unabhängig vom Router.</p>
+<h2 id="regeln">Zulässige Nutzung</h2>
+<p>Nutze Netzwacht nur in Netzen, die dir gehören oder für die du eine ausdrückliche Erlaubnis hast. Gerätesuche und Portscan senden Anfragen an fremde Geräte und können von Sicherheitssystemen als Angriff gewertet werden. Das Prüfen fremder Netze ohne Erlaubnis kann strafbar sein.</p>
+<p>Die Ergebnisse sind Messungen zum Zeitpunkt der Prüfung. Sie ersetzen keine vollständige Sicherheitsprüfung. Ein Dienstname neben einem Port ist die übliche Zuordnung und nicht geprüft.</p>
+<h2 id="datenschutz">Datenschutzerklärung</h2>
+<p><small>Stand 27. Dezember 2026</small></p>
+<p>Verantwortlich ist Daniel Gerharts. Anschrift und Kontakt stehen im <a href="/ein-strich/#impressum">Impressum</a>.</p>
+<h3>Verarbeitung auf deinem Gerät</h3>
+<p>Netzwacht benötigt kein Konto. Die App enthält keine Werbung, keine Analyse- und keine Trackingdienste und sendet keine Diagnosen an den Entwickler. Die Auswertung erfolgt auf deinem Gerät.</p>
+<p>Bei einer Prüfung verarbeitet die App Daten deines Netzes: IP-Adressen, Gerätenamen, offene Ports und Antwortzeiten. Nach Anmeldung am Router oder Controller kommen je nach System MAC-Adressen, WLAN-Namen, Einstellungen, Freigaben, Datenraten und Ereignisse hinzu. Diese Daten bleiben überwiegend im Arbeitsspeicher und werden beim Wechsel in den Hintergrund oder beim Netzwechsel verworfen.</p>
+<h3>Was dauerhaft gespeichert wird</h3>
+<p>Lokal gespeichert bleiben die letzten Messungen der Werkzeuge und HTTPS-Prüfungen je Standort, Überwachungsziele mit ihren Messreihen, das Änderungsprotokoll, angelegte Standorte sowie von dir gespeicherte Befunde mit Notizen. Du kannst diese Einträge im Verlauf und beim jeweiligen Standort löschen. Zugangsdaten zu Routern und Controllern speichert die App nur auf deinen Wunsch im gerätegebundenen Schlüsselbund. Entferne sie vor der Deinstallation in der App.</p>
+<p>Mit dem Löschen der App entfernst du den lokalen App-Speicher. Je nach Geräteeinstellung können Daten in einem Backup enthalten sein.</p>
+<h3>Berechtigungen</h3>
+<p>Der Zugriff auf das lokale Netzwerk ist für Gerätesuche, Routerabfragen und Werkzeuge erforderlich. Face ID oder Touch ID bestätigen Änderungen am Router; die App erhält dabei keine biometrischen Daten. Mitteilungen sind freiwillig und melden Ergebnisse der Überwachung. Berechtigungen kannst du in den iOS-Einstellungen ändern.</p>
+<h3>Anfragen an Geräte und externe Dienste</h3>
+<p>Jede Messung sendet Anfragen an das gewählte Ziel. Router, Controller, Webdienste und geprüfte Geräte können diese Anfragen protokollieren. Ziele außerhalb deines Netzes sehen deine öffentliche IP-Adresse. Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. b DSGVO, weil die Abfrage die von dir gestartete Funktion ist.</p>
+<p>Folgende Dienste Dritter verwendet die App, jeweils erst nach deinem Start:</p>
+<p><strong>Cloudflare</strong> · „Netz prüfen“ und die Verbindungsdiagnose senden eine HTTPS-Anfrage an speed.cloudflare.com. Der Speedtest lädt Testdaten von dort und sendet künstliche Daten dorthin. <a href="https://www.cloudflare.com/de-de/privacypolicy/">Datenschutzerklärung von Cloudflare</a></p>
+<p><strong>RIPE NCC (RIPEstat)</strong> · ermittelt bei „Öffentliche IP“ deine öffentliche IP-Adresse und das zugehörige Netz. <a href="https://www.ripe.net/about-us/legal/ripe-ncc-privacy-statement/">Datenschutzerklärung des RIPE NCC</a></p>
+<p><strong>IANA und Registries</strong> · Für RDAP lädt die App das Verzeichnis der IANA und fragt die zuständige Registry nach der eingegebenen Domain oder IP-Adresse.</p>
+<p><strong>DNS-Server</strong> · DNS- und Mailabfragen gehen an die gewählten DNS-Server und können unverschlüsselt sein.</p>
+<p>Diese Anbieter können Daten auch außerhalb der EU verarbeiten. Die Hersteller der MAC-Adressen ermittelt die App mit einer mitgelieferten Liste ohne Netzabfrage.</p>
+<h3>Weitergabe durch dich</h3>
+<p>Berichte, CSV-Dateien und die Diagnosedatei verlassen das Gerät nur, wenn du sie teilst. Sie können IP- und MAC-Adressen, WLAN-Namen, Ziele und Regeln enthalten. Prüfe sie vor der Weitergabe. Kopierte Werte bleiben bis zu zwei Minuten in der Zwischenablage.</p>
+<h3>App Store, Website und Support</h3>
+<p>Den Kauf wickelt Apple ab. Der Entwickler erhält keine Zahlungsdaten. Hinweise dazu stehen in <a href="https://www.apple.com/de/legal/privacy/">Apples Datenschutzerklärung</a>.</p>
+<p>Diese Seite liegt bei GitHub Pages. Beim Aufruf erhält GitHub technische Daten wie IP-Adresse, Zeitpunkt, angeforderte Seite und Browserinformationen. Rechtsgrundlage ist Art. 6 Abs. 1 Buchst. f DSGVO; das berechtigte Interesse ist die sichere Bereitstellung der Hilfe und der Pflichtangaben. GitHub kann Daten auch in den USA verarbeiten. Näheres steht in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>. Eigene Zugriffsprotokolle führen wir nicht.</p>
+<p>Bei einer Anfrage per E-Mail verarbeiten wir deine Adresse, gegebenenfalls deinen Namen und den Inhalt der Nachricht zur Beantwortung (Art. 6 Abs. 1 Buchst. b oder f DSGVO). Wir löschen Anfragen nach Abschluss der Bearbeitung, soweit keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
+<h3>Deine Rechte</h3>
+<p>Nach der DSGVO kannst du Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit verlangen sowie einer Verarbeitung aufgrund berechtigter Interessen widersprechen. Wende dich dafür an <a href="mailto:d.gerharts@me.com">d.gerharts@me.com</a>. Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren, etwa bei der <a href="https://www.ldi.nrw.de/">Landesbeauftragten für Datenschutz und Informationsfreiheit Nordrhein-Westfalen</a>.</p>
+</body></html>
